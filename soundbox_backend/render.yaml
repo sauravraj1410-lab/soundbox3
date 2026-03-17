@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: soundbox-backend
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt && python manage.py collectstatic --noinput && python manage.py migrate"
+    startCommand: "gunicorn config.wsgi:application --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: API_KEY
+        value: "sk_soundbox_secure_123456"
+      - key: DB_ENGINE
+        value: "postgresql"
+      - key: DB_NAME
+        fromDatabase:
+          name: soundbox-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: soundbox-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: soundbox-db
+          property: password
+      - key: DB_HOST
+        fromDatabase:
+          name: soundbox-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: soundbox-db
+          property: port
+      - key: ALLOWED_HOSTS
+        value: "0.0.0.0,localhost,.onrender.com,soundbox-1.onrender.com"
+
+databases:
+  - name: soundbox-db
+    databaseName: soundbox
+    user: soundbox_user
+    plan: free
+    region: oregon

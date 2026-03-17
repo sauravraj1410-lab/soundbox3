@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soundbox_primary">#0F172A</color>
+    <color name="soundbox_primary_dark">#111827</color>
+    <color name="soundbox_accent">#D97706</color>
+    <color name="soundbox_surface">#FFFFFFFF</color>
+    <color name="soundbox_text">#1F2937</color>
+    <color name="soundbox_muted">#6B7280</color>
+    <color name="soundbox_stroke">#F0E7D8</color>
+    <color name="soundbox_status_bg">#FFF4D4</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

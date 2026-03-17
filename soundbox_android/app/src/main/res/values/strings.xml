@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UPI Soundbox</string>
+    <string name="notification_channel_name">Payment announcements</string>
+    <string name="notification_channel_description">Foreground notifications for incoming payment processing.</string>
+    <string name="notification_processing">Processing incoming payment</string>
+    <string name="soundbox_toggle">Soundbox ON/OFF</string>
+    <string name="soundbox_enabled_summary">When enabled, the app listens for UPI and bank credit SMS messages in the background.</string>
+    <string name="language_label">Announcement language</string>
+    <string name="loud_mode_label">Loud soundbox mode</string>
+    <string name="backend_url_label">Backend base URL</string>
+    <string name="backend_url_helper">Use http://10.0.2.2:8000/ on the emulator or your computer&#39;s LAN IP on a physical device.</string>
+    <string name="api_key_label">API key</string>
+    <string name="save_config">Save backend settings</string>
+    <string name="grant_permissions">Grant SMS permissions</string>
+    <string name="history_title">Transaction history</string>
+    <string name="history_empty">No payments detected yet.</string>
+    <string name="status_off">Soundbox is OFF.</string>
+    <string name="status_on">Soundbox is ON and listening for payment SMS.</string>
+    <string name="status_permissions_missing">Grant SMS and notification permissions to activate the soundbox.</string>
+    <string name="status_local_only">Soundbox is ON, but backend configuration is incomplete. Local announcements will still work.</string>
+    <string name="permissions_required">SMS and notification permissions are required for soundbox mode.</string>
+    <string name="settings_saved">Backend settings saved.</string>
+    <string name="label_sender_unknown">Unknown sender</string>
+    <string name="transaction_status_synced">Synced</string>
+    <string name="transaction_status_queued">Queued locally</string>
+    <string name="transaction_status_local_only">Local only</string>
+    <string name="hint_backend_url">http://10.0.2.2:8000/</string>
+    <string name="hint_api_key">sk_soundbox_secure_123456</string>
+    <string name="english">English</string>
+    <string name="hindi">Hindi</string>
+</resources>
