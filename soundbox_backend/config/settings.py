@@ -7,10 +7,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
 SECRET_KEY = os.getenv("SECRET_KEY", "django-insecure-change-me")
-DEBUG = os.getenv("DEBUG", "False").lower() == "true"
+DEBUG = os.getenv("DEBUG", "False").lower() == "false"
 ALLOWED_HOSTS = [
     host.strip()
-    for host in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost,soundbox-1.onrender.com").split(",")
+    for host in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost,soundbox3.onrender.com").split(",")
     if host.strip()
 ]
 API_KEY = os.getenv("API_KEY", "")
